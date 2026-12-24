@@ -5,17 +5,15 @@ title: Chuah Seong Rong, Software Engineer
 ---
 <section class="lead" aria-label="Lead story">
   <article class="lead__story">
-    <h2>Engineer Modernises Legacy System, Cuts Incidents by 70%</h2>
-    <p class="standfirst">Chuah Seong Rong has spent five years building trading platforms and insurance systems in Java and Spring Boot.</p>
+    {% assign lead = site.data.front.lead %}
+    <h2>{{ lead.headline }}</h2>
+    <p class="standfirst">{{ lead.standfirst }}</p>
     <figure class="lead__photo">
-      <img src="/assets/images/portrait.jpg" width="1000" height="1040" alt="Chuah Seong Rong in a dark coat and round glasses, looking off to one side beside a stone wall">
-      <figcaption>Chuah Seong Rong, software engineer, Singapore.</figcaption>
+      <img src="{{ lead.photo }}" alt="{{ lead.photo_alt }}">
+      <figcaption>{{ lead.caption }}</figcaption>
     </figure>
     <div class="lead__text">
-      <p>As tech lead on a legacy modernisation project at Amaris Consulting, Chuah owned the refactoring roadmap and brought the incident rate down by 70%.</p>
-      <p>The work runs across the full stack, from JVM tuning and CI/CD pipelines to Angular frontends and Kubernetes deployments. It also runs outside the codebase: Chuah works directly with clients to turn business needs into cloud architecture.</p>
-      <p>Before insurance came trading. At iFAST in Kuala Lumpur, Chuah built platforms used by clients in three countries.</p>
-      <p><a href="#work">Read the work history</a> or <a href="#contact">write to Chuah</a>.</p>
+      {{ lead.text | markdownify }}
     </div>
   </article>
 
@@ -24,8 +22,8 @@ title: Chuah Seong Rong, Software Engineer
       <h2>Market report</h2>
       <table>
         <tbody>
-          {% for f in site.data.figures %}
-          <tr><th scope="row">{{ f.name }}<small>{{ f.note }}</small></th><td>{{ f.move }}</td></tr>
+          {% for f in site.data.figures.figures %}
+          <tr><th scope="row">{{ f.name }}<small>{{ f.note }}</small></th><td>{{ f.value }}</td></tr>
           {% endfor %}
         </tbody>
       </table>
@@ -46,12 +44,12 @@ title: Chuah Seong Rong, Software Engineer
 <section id="work" class="section">
   <h2 class="section__title">Work</h2>
   <div class="work">
-    {% for j in site.data.jobs %}
+    {% for j in site.data.jobs.jobs %}
     {% if forloop.index == 3 %}<div class="work__rest">{% endif %}
     <article>
       <h3>{{ j.headline }}</h3>
       <p class="byline"><span>{{ j.role }}, {{ j.company }}</span><span>{{ j.place }}</span><span>{{ j.dates }}</span></p>
-      {% for p in j.body %}<p>{{ p }}</p>{% endfor %}
+      {{ j.body | markdownify }}
     </article>
     {% if forloop.last and forloop.index > 2 %}</div>{% endif %}
     {% endfor %}
@@ -61,7 +59,7 @@ title: Chuah Seong Rong, Software Engineer
 <section id="projects" class="section">
   <h2 class="section__title">Projects</h2>
   <div class="projects">
-    {% for p in site.data.projects %}
+    {% for p in site.data.projects.projects %}
     <article class="project{% if forloop.first %} project--lead{% endif %}">
       {% if p.image %}<img src="{{ p.image }}" loading="lazy" alt="{{ p.alt }}">{% endif %}
       <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
@@ -81,10 +79,10 @@ title: Chuah Seong Rong, Software Engineer
 <section id="skills" class="section">
   <h2 class="section__title">Skills</h2>
   <div class="skills">
-    {% for g in site.data.skills %}
+    {% for g in site.data.skills.groups %}
     <div>
-      <h3>{{ g.group }}</h3>
-      <ul>{% for s in g.items %}<li>{{ s.n }}{% if s.v %}<span>{{ s.v }}</span>{% endif %}</li>{% endfor %}</ul>
+      <h3>{{ g.name }}</h3>
+      <ul>{% for s in g.skills %}<li>{{ s.name }}{% if s.versions %}<span>{{ s.versions }}</span>{% endif %}</li>{% endfor %}</ul>
     </div>
     {% endfor %}
   </div>
@@ -132,7 +130,7 @@ title: Chuah Seong Rong, Software Engineer
 
   <section id="contact" class="section">
     <h2 class="section__title">Letters to the editor</h2>
-    <p>Have a role, a project or a question? Write to Chuah here.</p>
+    <p>{{ site.data.front.contact_intro }}</p>
     <form action="{{ site.contact_form }}" method="post" class="letter">
       <input type="hidden" name="_subject" value="Letter from imseongrong.dev">
       <input type="hidden" name="_template" value="table">

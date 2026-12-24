@@ -1,6 +1,8 @@
 ---
 title: How this paper goes to press
-description: This site is a newspaper made of Markdown, six YAML files and no build pipeline of its own.
+description: This site is a newspaper made of Markdown, a few YAML files and no build pipeline of its own.
+date: 2026-12-24
+published: true
 tags: [jekyll, css, github pages]
 ---
 
@@ -15,7 +17,9 @@ awards:
   - { what: "Champion", where: "APU Battle of Hackers", when: "2019" }
 ```
 
-Blog posts are Markdown files in a `_posts` folder. GitHub Pages runs Jekyll itself when it sees a push, so there is no workflow file, no Node toolchain and no generated CSS checked in. The old site needed Tailwind, jQuery and several other libraries. This one loads nothing from another domain.
+For everyday edits there is no need to open those files. [Pages CMS](https://pagescms.org/) reads one configuration file in the repository, turns the data into forms, and commits each save to GitHub.
+
+Blog posts are Markdown files in a `_posts` folder. GitHub Pages runs Jekyll itself when it sees a push, so the site needs no Node toolchain and no generated CSS checked in. The old site needed Tailwind, jQuery and several other libraries. This one loads nothing from another domain.
 
 ## Setting a newspaper in CSS grid
 

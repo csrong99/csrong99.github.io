@@ -1,10 +1,37 @@
-- group: Languages
-  items: [{n: Java, v: "8, 17, 21"}, {n: C#}, {n: TypeScript}, {n: JavaScript}, {n: Python}, {n: SQL}]
-- group: Frameworks
-  items: [{n: Spring Boot, v: "2.x, 3.x"}, {n: Angular}, {n: ASP.NET}, {n: React}]
-- group: Cloud and delivery
-  items: [{n: AWS}, {n: GCP}, {n: Docker}, {n: Kubernetes}, {n: Terraform}, {n: Jenkins}, {n: Apigee X}]
-- group: AI tooling
-  items: [{n: GitHub Copilot Agent}, {n: Claude}, {n: MCP}, {n: Harness}]
-- group: Protocols and markup
-  items: [{n: FIX Protocol}, {n: HTML}, {n: CSS}]
+groups:
+- name: Languages
+  skills:
+  - name: Java
+    versions: 8, 17, 21
+  - name: C#
+  - name: TypeScript
+  - name: JavaScript
+  - name: Python
+  - name: SQL
+- name: Frameworks
+  skills:
+  - name: Spring Boot
+    versions: 2.x, 3.x
+  - name: Angular
+  - name: ASP.NET
+  - name: React
+- name: Cloud and delivery
+  skills:
+  - name: AWS
+  - name: GCP
+  - name: Docker
+  - name: Kubernetes
+  - name: Terraform
+  - name: Jenkins
+  - name: Apigee X
+- name: AI tooling
+  skills:
+  - name: GitHub Copilot Agent
+  - name: Claude
+  - name: MCP
+  - name: Harness
+- name: Protocols and markup
+  skills:
+  - name: FIX Protocol
+  - name: HTML
+  - name: CSS

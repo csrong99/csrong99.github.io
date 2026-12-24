@@ -1,23 +1,29 @@
+projects:
 - title: Siri learns when the next bus is due
   url: https://github.com/csrong99/public-transport-siri-integration
-  body: Ask “next bus” or “next train” and Siri reads out the next departure, then offers a timer that allows for your walk. Behind it are a Cloudflare Worker in TypeScript and three iOS Shortcuts. Bus times are live from Singapore’s LTA DataMall. Train times come from the official timetable, because LTA publishes no live ones.
+  body: |
+    Ask “next bus” or “next train” and Siri reads out the next departure, then offers a timer that allows for your walk. Behind it are a Cloudflare Worker in TypeScript and three iOS Shortcuts. Bus times are live from Singapore’s LTA DataMall. Train times come from the official timetable, because LTA publishes no live ones.
   dialogue:
-    - who: You
-      line: Hey Siri, next bus.
-    - who: Siri
-      line: Bus 15 at Opp Bishan Stn is arriving in 6 minutes, then 14 minutes and 25 minutes. It’s a double decker with seats available. Do you want a 6 minute timer for bus 15?
+  - who: You
+    line: Hey Siri, next bus.
+  - who: Siri
+    line: Bus 15 at Opp Bishan Stn is arriving in 6 minutes, then 14 minutes and 25 minutes. It’s a double decker with seats available. Do you want a 6 minute timer for bus 15?
 - title: Surface Pro 7 cameras wake up on Linux
   url: https://github.com/csrong99/sp7-pro-ipu4-camera
-  body: Kernel driver patches and scripts that get the front and rear cameras working in ordinary Linux apps, with DKMS packaging and Secure Boot signing. It builds on the community driver [surfacepro7-camera-ir](https://github.com/paicheck/surfacepro7-camera-ir). Experimental, and tested on one device.
+  body: |
+    Kernel driver patches and scripts that get the front and rear cameras working in ordinary Linux apps, with DKMS packaging and Secure Boot signing. It builds on the community driver [surfacepro7-camera-ir](https://github.com/paicheck/surfacepro7-camera-ir). Experimental, and tested on one device.
 - title: Hackathon team measures slopes before they slip
   url: https://github.com/csrong99/land-slope-monitoring
-  body: A Python and FastAPI service that uses PySlope to assess slope stability from terrain and soil data. It was part of Team H2OByte’s entry to the Air Selangor Data & Digital Hackathon 2024.
+  body: |
+    A Python and FastAPI service that uses PySlope to assess slope stability from terrain and soil data. It was part of Team H2OByte’s entry to the Air Selangor Data & Digital Hackathon 2024.
 - title: Camera keeps an eye on the crops
   image: /assets/images/crop-imaging.jpg
   alt: Two aloe vera plants outlined and boxed by the detector, labelled with 100% confidence
-  body: A final-year project that finds and measures crops on video. The object detection model was trained by transfer learning and sits behind a Django web frontend.
+  body: |
+    A final-year project that finds and measures crops on video. The object detection model was trained by transfer learning and sits behind a Django web frontend.
 - title: Student club gets a home page
   url: https://gdsctaruc.github.io/
   image: /assets/images/student-club.jpg
   alt: Home page of the Google Developer Student Club chapter at TAR UMT
-  body: A static site for the Google Developer Student Club chapter that Chuah founded. [See the source](https://github.com/GDSCTARUC/gdsctaruc.github.io).
+  body: |
+    A static site for the Google Developer Student Club chapter that Chuah founded. [See the source](https://github.com/GDSCTARUC/gdsctaruc.github.io).

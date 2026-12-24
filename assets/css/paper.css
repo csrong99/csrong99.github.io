@@ -75,7 +75,7 @@ button:hover { background: var(--ink); color: var(--paper); }
 .lead__story { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.25rem var(--gap); align-content: start; }
 .lead__story > h2 { grid-column: 1 / -1; font-size: clamp(2.5rem, 5.6vw, 4.75rem); line-height: 1; letter-spacing: -.01em; }
 .lead__story > .standfirst { grid-column: 1 / -1; }
-.lead__photo img { width: 100%; mix-blend-mode: var(--photo); }
+.lead__photo img { width: 100%; filter: grayscale(1); mix-blend-mode: var(--photo); }
 figcaption { font: 500 .8125rem/1.4 var(--label); color: var(--soft); padding-top: .5rem; }
 .lead__text p + p { margin-top: .75rem; }
 .lead__text p:first-child::first-letter { float: left; font: 600 4.1rem/.78 var(--head); padding: .06em .09em 0 0; }
@@ -106,7 +106,7 @@ figcaption { font: 500 .8125rem/1.4 var(--label); color: var(--soft); padding-to
 /* Projects */
 .projects { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
 .project h3 { font-size: 1.5rem; margin-bottom: .5rem; }
-.project img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: right center; mix-blend-mode: var(--photo); margin-bottom: .75rem; }
+.project img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: right center; filter: grayscale(1); mix-blend-mode: var(--photo); margin-bottom: .75rem; }
 .project--lead { grid-column: 1 / -1; border-bottom: 1px solid var(--hair); padding-bottom: var(--gap); }
 .project--lead h3 { font-size: clamp(2rem, 4vw, 3.25rem); margin-bottom: .75rem; }
 .project__body { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--gap) * 2); }

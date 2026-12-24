@@ -1,6 +1,8 @@
 ---
 title: One buffer is not enough
 description: The Surface Pro 7 camera worked once on Linux, then claimed to be in use. The fix was to make the driver wait for three buffers.
+date: 2026-12-25
+published: false
 tags: [linux, kernel, v4l2]
 ---
 
