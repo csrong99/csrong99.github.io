@@ -1,11 +1,15 @@
 ---
 title: Why Siri knows when the bus is live, but not the train
-description: Singapore publishes live bus arrivals but no live train times. Filling the gap took a timetable, an index and a day that lasts longer than 24 hours.
+description: >-
+  Singapore publishes live bus arrivals but no live train times. Filling the gap
+  took a timetable, an index and a day that lasts longer than 24 hours.
 date: 2026-12-25
-published: false
-tags: [typescript, cloudflare workers, gtfs]
+published: true
+tags:
+  - typescript
+  - cloudflare workers
+  - gtfs
 ---
-
 “Hey Siri, next bus” gets a live answer. The bus is tracked by GPS, and Singapore’s Land Transport Authority (LTA) refreshes its arrival feed every 20 seconds. “Hey Siri, next train” gets an answer that begins “by the timetable”, because LTA does not publish live train arrivals.
 
 Both answers come from [one small Cloudflare Worker](https://github.com/csrong99/public-transport-siri-integration) and three iOS Shortcuts. The bus half is mostly formatting. The train half needed a timetable that a Worker can search in one read.
