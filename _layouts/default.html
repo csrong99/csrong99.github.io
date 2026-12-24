@@ -41,6 +41,7 @@
     <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
     <ul>
       {% for l in site.data.front.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
+      {% if site.data.front.resume %}<li><a href="{{ site.data.front.resume }}" download="Chuah Seong Rong Resume.pdf">Resume</a></li>{% endif %}
       <li><a href="/feed.xml">RSS</a></li>
     </ul>
   </footer>

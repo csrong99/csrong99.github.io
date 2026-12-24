@@ -47,6 +47,8 @@ h1 a:hover, h2 a:hover, h3 a:hover { text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 button { font: 600 .875rem/1 var(--label); color: var(--ink); background: none; border: 1px solid var(--ink); border-radius: 0; padding: .65rem .9rem; cursor: pointer; }
 button:hover { background: var(--ink); color: var(--paper); }
+.button { display: inline-block; font: 600 .9375rem/1 var(--label); color: var(--paper); background: var(--ink); padding: .85rem 1.1rem; text-decoration: none; }
+.button:hover { background: var(--link); }
 [hidden] { display: none !important; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: .5rem; z-index: 1; }
