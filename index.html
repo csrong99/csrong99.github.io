@@ -56,6 +56,24 @@ title: Chuah Seong Rong, Software Engineer
   </div>
 </section>
 
+{% assign recs = site.data.recommendations.recommendations %}
+{% if recs.size > 0 %}
+<section id="recommendations" class="section" data-page="recommendations">
+  <h2 class="section__title">Recommendations</h2>
+  {% for r in recs %}
+  <figure class="recommendation">
+    <blockquote>{{ r.quote | markdownify }}</blockquote>
+    <figcaption>
+      <strong>{{ r.name }}</strong>
+      {% if r.title %}<span>{{ r.title }}</span>{% endif %}
+      {% if r.relationship %}<span>{{ r.relationship }}</span>{% endif %}
+      {% if r.date %}<span>{{ r.date }}, via LinkedIn</span>{% endif %}
+    </figcaption>
+  </figure>
+  {% endfor %}
+</section>
+{% endif %}
+
 <section id="projects" class="section" data-page="projects">
   <h2 class="section__title">Projects</h2>
   <div class="projects">

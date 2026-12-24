@@ -95,6 +95,23 @@ content:
               - { name: headline, label: Headline, type: string, required: true }
               - { name: body, label: Story, type: rich-text }
 
+      - name: recommendations
+        label: Recommendations
+        type: file
+        path: _data/recommendations.yml
+        operations: false
+        fields:
+          - name: recommendations
+            label: Recommendations
+            type: object
+            list: { collapsible: { summary: "{name}" } }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: title, label: Job title, type: string }
+              - { name: relationship, label: How you worked together, type: string }
+              - { name: date, label: Date, type: string }
+              - { name: quote, label: Recommendation, type: rich-text, required: true, description: "Quote it exactly as it was written." }
+
       - name: projects
         label: Projects
         type: file

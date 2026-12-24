@@ -1,35 +1,35 @@
 jobs:
-- company: Amaris Consulting
+- company: Amaris Consulting, part of Mantu
   role: Experienced Consultant
   place: Singapore
   dates: August 2023 to present; Consultant until October 2026
   headline: Ten engineers take on a coding agent, and features ship 70% faster
   body: |
-    Chuah led the “Pioneer” initiative, which brought GitHub Copilot Agent to a team of 10 engineers. Feature delivery sped up by 70% with test coverage at 90%. Chuah also built the tooling behind it, with custom skills, multi-agent orchestration, MCP integrations and harness engineering.
+    Chuah was the person in charge of the “Pioneer” initiative, which brought GitHub Copilot Agent to a team of 10 engineers and used AI tools to build systems from the ground up to production-ready delivery. Feature delivery sped up by 70% with test coverage at 90%. Chuah also designed and built the infrastructure behind it, with custom skills, multi-agent orchestration, Model Context Protocol (MCP) integrations and harness engineering.
 
-    The day job is distributed services for an insurance client, built with Java 8, 17 and 21, Spring Boot and Angular, and deployed on AWS through Docker, Terraform and Kubernetes. One service gained 60% in throughput from multithreading and the Producer/Consumer pattern.
+    Since August 2023 the day job has been contracting for an insurance client, building distributed services with Java 8, 17 and 21, Spring Boot and Angular and deploying them on AWS through Docker, Terraform and Kubernetes. One service gained 60% in throughput from multithreading and the Producer/Consumer pattern, and now handles 10 heavy requests a second. As tech lead on a legacy modernisation project, Chuah cut the incident rate by 70%.
 
-    Chuah also turns client requirements into cloud architectures, presents them during scoping and discovery, and has managed an on-site deployment into a client’s live environment.
+    Chuah also works closely with clients to gather and analyse requirements, turns them into cloud architectures and presents the solutions. Some projects were delivered end to end at the client’s side, including on-site deployment and configuring systems in the live environment.
 - company: iFast Service Center
   role: IT Specialist
   place: Kuala Lumpur
   dates: November 2021 to August 2023
   headline: Forex monitor keeps up with 500 prices a second
   body: |
-    Chuah shipped monitoring for high-liquidity forex markets that handled 500 price updates a second in under 100 ms.
+    Chuah shipped monitoring for high-liquidity forex markets that handled 500 price updates a second in under 100 ms, to keep trading smooth for users.
 
-    The wider work was trading platforms for clients in three countries, built with Java, Spring Boot, Angular, C# and the FIX Protocol, from requirements and test design through to production debugging. Critical production incidents were resolved in under three hours.
+    The wider work was trading platforms for clients in three countries, built with Java, Spring Boot, Angular, C# and the FIX Protocol, from requirements and test case design through implementation to production debugging. Critical production incidents were resolved in under three hours, which kept downtime short and protected clients’ trading.
 - company: Tunku Abdul Rahman University College
   role: Part-time Tutor
   place: Kuala Lumpur
   dates: January to June 2022
   headline: Engineer takes a second desk, teaching Java
   body: |
-    Alongside the iFast job, Chuah taught Java, JavaServer Pages and web design in tutorials and practicals, and graded exams and coursework.
+    Alongside the iFast job, Chuah taught Java, JavaServer Pages and web design in tutorials and hands-on practicals. Chuah also graded exam papers and coursework, and gave students feedback on their progress.
 - company: Nettium
   role: Software Engineer Intern
   place: Kuala Lumpur
   dates: January to June 2021
   headline: Intern ships shop pages on a microservices platform
   body: |
-    Chuah developed pages for an e-commerce platform in C# and ASP.NET, reviewed test cases and debugged issues across services with TeamCity and Azure Repos.
+    Chuah developed pages for an e-commerce platform in C# and ASP.NET, reviewed test cases and debugged issues across services. The team worked with TeamCity, Azure Repos and Adobe XD.

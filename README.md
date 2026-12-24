@@ -12,7 +12,7 @@ Sign in to [Pages CMS](https://app.pagescms.org) with GitHub and open this repos
 | --- | --- |
 | Blog posts | `_posts/*.md` |
 | Lead story, motto, links and short intros | `_data/front.yml` |
-| Market report, Work, Projects, Skills, On the record | `_data/*.yml` |
+| Market report, Work, Recommendations, Projects, Skills, On the record | `_data/*.yml` |
 | Crossword clues | `_data/crossword.yml` |
 | Site name and search description | `_config.yml` |
 
