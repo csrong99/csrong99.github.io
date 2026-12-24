@@ -12,11 +12,15 @@ certificates:
 - what: CSX Cybersecurity Fundamentals
   where: ISACA
   when: '2019'
-- what: CCNA Routing and Switching
+- what: Cisco Certified Network Associate (CCNA), Routing and Switching
   where: Cisco
   when: '2019'
 - what: Google IT Support
   where: Google
+- what: Perform Real-Time Object Detection with YOLOv3
+  where: Short course
+- what: 'Data Analysis with Python: Zero to Pandas'
+  where: Short course
 leadership:
 - what: Lead, Google Developer Student Club
   where: Founded the TAR UC chapter, ran 6 events and taught 4 workshops
@@ -43,3 +47,6 @@ awards:
 - what: Top 10
   where: Codetisan Coding Challenge
   when: '2022'
+- what: Participant
+  where: iUM Disrupt Hackathon
+  when: '2020'

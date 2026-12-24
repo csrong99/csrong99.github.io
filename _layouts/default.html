@@ -48,13 +48,14 @@
   <nav class="folio" id="folio" aria-label="Pages">
     <button type="button" aria-label="Previous page">←</button>
     <select aria-label="Go to page">
-      <option value="front">1. Front page</option>
-      <option value="work">2. Work</option>
-      <option value="projects">3. Projects</option>
-      <option value="skills">4. Skills</option>
-      <option value="record">5. On the record</option>
-      <option value="crossword">6. Crossword</option>
-      <option value="contact">7. Letters</option>
+      {% assign n = 0 %}
+      {% assign pages = "front:Front page,work:Work,recommendations:Recommendations,projects:Projects,skills:Skills,record:On the record,crossword:Crossword,contact:Letters" | split: "," %}
+      {% for entry in pages %}
+      {% assign p = entry | split: ":" %}
+      {% if p[0] == "recommendations" and site.data.recommendations.recommendations.size == 0 %}{% continue %}{% endif %}
+      {% assign n = n | plus: 1 %}
+      <option value="{{ p[0] }}">{{ n }}. {{ p[1] }}</option>
+      {% endfor %}
     </select>
     <button type="button" aria-label="Next page">→</button>
   </nav>

@@ -17,6 +17,7 @@ groups:
   - name: React
 - name: Cloud and delivery
   skills:
+  - name: Cloud computing
   - name: AWS
   - name: GCP
   - name: Docker
