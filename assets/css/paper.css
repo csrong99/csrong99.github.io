@@ -220,8 +220,50 @@ figcaption { font: 500 .8125rem/1.4 var(--label); color: var(--soft); padding-to
   .masthead__strip > :first-child { display: none; }
   .masthead__strip time { flex: 1; }
 }
+/* Page turning on phones. The script is assets/js/flip.js. */
+.folio { display: none; }
+@media screen {
+  .paged [data-page]:not(.is-open) { display: none; }
+  .paged body { touch-action: pan-y pinch-zoom; overscroll-behavior-x: none; padding-bottom: 5rem; }
+  .paged .section { margin-top: 0; border-top: 0; padding-top: 1.5rem; }
+  .paged .section__title { font-size: 2.75rem; border-bottom: 3px double var(--ink); padding-bottom: .6rem; }
+  .paged .footer { margin-top: 2.5rem; padding-bottom: 1rem; }
+  .paged .folio { position: fixed; z-index: 40; inset: auto 0 0; display: grid; grid-template-columns: 3.5rem 1fr 3.5rem; background: var(--paper); border-top: 3px double var(--ink); padding-bottom: env(safe-area-inset-bottom); }
+  .folio button, .folio select { min-height: 3rem; border: 0; border-radius: 0; padding: 0; background: none; color: inherit; font: 600 1rem/1 var(--label); }
+  .folio button { font-size: 1.375rem; }
+  .folio button:disabled { opacity: .25; cursor: default; }
+  .folio button:hover { background: none; color: inherit; }
+  .folio button:active { background: var(--tint); }
+  .folio select { text-align: center; text-align-last: center; appearance: none; text-decoration: underline; text-underline-offset: .25em; }
+  .folio option { background: var(--paper); }
+}
+.sheet, .flap { position: fixed; inset: 0; height: 100vh; height: 100dvh; overflow: hidden; background: var(--paper); pointer-events: none; }
+.sheet { z-index: 30; padding: 0 clamp(1rem, 3vw, 2.5rem); will-change: clip-path; }
+/* The underside: faint columns of print, and a curl where the paper bends. */
+.flap {
+  z-index: 32; transform-origin: 0 0; will-change: transform, clip-path;
+  --curl: rgb(0 0 0 / .34); --shine: rgb(255 255 255 / .6);
+  background:
+    linear-gradient(var(--lean), transparent var(--fold), var(--curl) var(--fold), transparent calc(var(--fold) + 1.1rem), var(--shine) calc(var(--fold) + 2.2rem), transparent calc(var(--fold) + 5rem), rgb(0 0 0 / .08) calc(var(--fold) + 14rem)),
+    linear-gradient(90deg, var(--paper) 1rem, transparent 1rem calc(50% - .5rem), var(--paper) calc(50% - .5rem) calc(50% + .5rem), transparent calc(50% + .5rem) calc(100% - 1rem), var(--paper) calc(100% - 1rem)),
+    repeating-linear-gradient(transparent 0 .55rem, color-mix(in srgb, var(--ink) 7%, transparent) .55rem .8rem),
+    var(--paper);
+}
+.shade { position: fixed; z-index: 31; top: -10vh; left: 0; width: 3rem; height: 120vh; transform-origin: 0 10vh; pointer-events: none; background: linear-gradient(90deg, rgb(0 0 0 / .38), transparent); }
+@media (prefers-color-scheme: dark) { :root:not([data-edition="day"]) .flap { --shine: rgb(255 255 255 / .1); --curl: rgb(0 0 0 / .7); } }
+:root[data-edition="night"] .flap { --shine: rgb(255 255 255 / .1); --curl: rgb(0 0 0 / .7); }
+
+/* The same turn between the front page and the blog. */
+@media (max-width: 48rem) and (orientation: portrait) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*) { animation: none; }
+  ::view-transition-old(*), ::view-transition-new(*) { animation: none; mix-blend-mode: normal; }
+  ::view-transition-old(root) { z-index: 2; }
+  .turning-back::view-transition-old(root) { z-index: 0; }
+  .turning-back::view-transition-new(root) { z-index: 2; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  .sections, #crossword, #contact, #edition, .footer { display: none; }
+  .sections, #crossword, #contact, #edition, .footer, .folio { display: none; }
   body { max-width: none; }
 }

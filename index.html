@@ -3,7 +3,7 @@ layout: default
 front: true
 title: Chuah Seong Rong, Software Engineer
 ---
-<section class="lead" aria-label="Lead story">
+<section class="lead" data-page="front" aria-label="Lead story">
   <article class="lead__story">
     {% assign lead = site.data.front.lead %}
     <h2>{{ lead.headline }}</h2>
@@ -41,7 +41,7 @@ title: Chuah Seong Rong, Software Engineer
   </aside>
 </section>
 
-<section id="work" class="section">
+<section id="work" class="section" data-page="work">
   <h2 class="section__title">Work</h2>
   <div class="work">
     {% for j in site.data.jobs.jobs %}
@@ -56,7 +56,7 @@ title: Chuah Seong Rong, Software Engineer
   </div>
 </section>
 
-<section id="projects" class="section">
+<section id="projects" class="section" data-page="projects">
   <h2 class="section__title">Projects</h2>
   <div class="projects">
     {% for p in site.data.projects.projects %}
@@ -76,7 +76,7 @@ title: Chuah Seong Rong, Software Engineer
   </div>
 </section>
 
-<section id="skills" class="section">
+<section id="skills" class="section" data-page="skills">
   <h2 class="section__title">Skills</h2>
   <div class="skills">
     {% for g in site.data.skills.groups %}
@@ -88,7 +88,7 @@ title: Chuah Seong Rong, Software Engineer
   </div>
 </section>
 
-<section id="record" class="section">
+<section id="record" class="section" data-page="record">
   <h2 class="section__title">On the record</h2>
   <div class="records">
     {% include record.html title="Education" rows=site.data.record.education %}
@@ -100,7 +100,7 @@ title: Chuah Seong Rong, Software Engineer
 
 <div class="backpage">
   {% assign cw = site.data.crossword %}
-  <section id="crossword" class="section">
+  <section id="crossword" class="section" data-page="crossword">
     <h2 class="section__title">Crossword</h2>
     <p class="crossword__intro">Every answer is something from this page.</p>
     <div class="crossword" id="cw" data-width="{{ cw.width }}" data-height="{{ cw.height }}">
@@ -128,7 +128,7 @@ title: Chuah Seong Rong, Software Engineer
     </div>
   </section>
 
-  <section id="contact" class="section">
+  <section id="contact" class="section" data-page="contact">
     <h2 class="section__title">Letters to the editor</h2>
     <p>{{ site.data.front.contact_intro }}</p>
     <form action="{{ site.contact_form }}" method="post" class="letter">
