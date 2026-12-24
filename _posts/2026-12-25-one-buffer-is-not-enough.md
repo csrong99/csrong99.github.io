@@ -1,11 +1,15 @@
 ---
 title: One buffer is not enough
-description: The Surface Pro 7 camera worked once on Linux, then claimed to be in use. The fix was to make the driver wait for three buffers.
+description: >-
+  The Surface Pro 7 camera worked once on Linux, then claimed to be in use. The
+  fix was to make the driver wait for three buffers.
 date: 2026-12-25
-published: false
-tags: [linux, kernel, v4l2]
+published: true
+tags:
+  - linux
+  - kernel
+  - v4l2
 ---
-
 The Surface Pro 7’s cameras hang off an Intel image processor that has no driver in mainline Linux. A [community driver](https://github.com/paicheck/surfacepro7-camera-ir) gets most of the way there. With it, the camera would open once, and after that apps were told it was in use.
 
 This is about one of the [patches](https://github.com/csrong99/sp7-pro-ipu4-camera) that fixed that, a short one that explains a lot. The patches were written with help from Claude Code.
