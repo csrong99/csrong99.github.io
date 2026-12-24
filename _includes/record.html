@@ -1,0 +1,8 @@
+<div class="record">
+  <h3>{{ include.title }}</h3>
+  <ul>
+    {% for r in include.rows %}
+    <li><strong>{{ r.what }}</strong><span>{{ r.where }}</span><span class="record__when">{{ r.when }}</span></li>
+    {% endfor %}
+  </ul>
+</div>

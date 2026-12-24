@@ -1,0 +1,10 @@
+- group: Languages
+  items: [{n: Java, v: "8, 17, 21"}, {n: C#}, {n: TypeScript}, {n: JavaScript}, {n: Python}, {n: SQL}]
+- group: Frameworks
+  items: [{n: Spring Boot, v: "2.x, 3.x"}, {n: Angular}, {n: ASP.NET}, {n: React}]
+- group: Cloud and delivery
+  items: [{n: AWS}, {n: GCP}, {n: Docker}, {n: Kubernetes}, {n: Terraform}, {n: Jenkins}, {n: Apigee X}]
+- group: AI tooling
+  items: [{n: GitHub Copilot Agent}, {n: Claude}, {n: MCP}, {n: Harness}]
+- group: Protocols and markup
+  items: [{n: FIX Protocol}, {n: HTML}, {n: CSS}]

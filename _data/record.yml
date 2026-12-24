@@ -1,0 +1,17 @@
+education:
+  - { what: "Bachelor of Computer Science (Hons) in Software Engineering", where: "Tunku Abdul Rahman University College, CGPA 3.86", when: "2019–2021" }
+  - { what: "Diploma in Science (Computer Science and Computer Mathematics)", where: "Tunku Abdul Rahman University College, CGPA 3.83", when: "2017–2019" }
+certificates:
+  - { what: "Certified Engineer in Computer Vision", where: "CertifAI, Skymind", when: "2021" }
+  - { what: "CSX Cybersecurity Fundamentals", where: "ISACA", when: "2019" }
+  - { what: "CCNA Routing and Switching", where: "Cisco", when: "2019" }
+leadership:
+  - { what: "Lead, Google Developer Student Club", where: "Founded the TAR UC chapter, ran 6 events and taught 4 workshops", when: "2020–2021" }
+  - { what: "Student Committee Chairperson, ICDXA2020", where: "Led a 50-person conference committee", when: "2019–2020" }
+awards:
+  - { what: "Champion", where: "APU Battle of Hackers", when: "2019" }
+  - { what: "1st runner-up", where: "Microsoft Imagine Cup hackathon, TAR UC", when: "2018" }
+  - { what: "2nd runner-up", where: "Wargame CTF", when: "2020" }
+  - { what: "2nd runner-up", where: "F-Secure Cyber Security Competition", when: "2020" }
+  - { what: "2nd runner-up", where: "Algo League Challenge", when: "2019" }
+  - { what: "Top 10", where: "Codetisan Coding Challenge", when: "2022" }

@@ -1,0 +1,24 @@
+- company: Amaris Consulting
+  role: Consultant
+  place: Singapore
+  dates: August 2023 to present
+  headline: Ten engineers take on a coding agent, and features ship 70% faster
+  body:
+    - Chuah led the “Pioneer” initiative, which brought GitHub Copilot Agent to a team of 10 engineers. Feature delivery sped up by 70% with test coverage at 90%.
+    - The day job is distributed services for an insurance client, built with Java 8, 17 and 21, Spring Boot and Angular, and deployed on AWS through Docker, Terraform and Kubernetes. One service gained 60% in throughput from multithreading and the Producer/Consumer pattern.
+    - Chuah also designs cloud architectures and presents them to clients during scoping and discovery.
+- company: iFast Service Center
+  role: IT Specialist
+  place: Kuala Lumpur
+  dates: November 2021 to August 2023
+  headline: Forex monitor keeps up with 500 prices a second
+  body:
+    - Chuah shipped monitoring for high-liquidity forex markets that handled 500 price updates a second in under 100 ms.
+    - The wider work was trading platforms for clients in three countries, built with Java, Spring Boot, Angular, C# and the FIX Protocol, from requirements and test design through to production debugging. Critical production incidents were resolved in under three hours.
+- company: Nettium
+  role: Software Engineer Intern
+  place: Kuala Lumpur
+  dates: January to June 2021
+  headline: Intern ships shop pages on a microservices platform
+  body:
+    - Chuah developed pages for an e-commerce platform in C# and ASP.NET, reviewed test cases and debugged issues across services with TeamCity and Azure Repos.

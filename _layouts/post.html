@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post__head">
+    <h1>{{ page.title }}</h1>
+    <p class="standfirst">{{ page.description }}</p>
+    {% include byline.html post=page %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <nav class="post__more" aria-label="More posts">
+    {% if page.previous.url %}<a href="{{ page.previous.url }}"><span>Previous</span>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url }}"><span>Next</span>{{ page.next.title }}</a>{% endif %}
+    <a href="/blog/"><span>Blog</span>All posts</a>
+  </nav>
+</article>
