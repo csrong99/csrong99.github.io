@@ -14,7 +14,7 @@ title: Chuah Seong Rong, Software Engineer
     <div class="lead__text">
       <p>As tech lead on a legacy modernisation project at Amaris Consulting, Chuah owned the refactoring roadmap and brought the incident rate down by 70%.</p>
       <p>The work runs across the full stack, from JVM tuning and CI/CD pipelines to Angular frontends and Kubernetes deployments. It also runs outside the codebase: Chuah works directly with clients to turn business needs into cloud architecture.</p>
-      <p>Before insurance came trading. At iFast in Kuala Lumpur, Chuah built platforms used by clients in three countries.</p>
+      <p>Before insurance came trading. At iFAST in Kuala Lumpur, Chuah built platforms used by clients in three countries.</p>
       <p><a href="#work">Read the work history</a> or <a href="#contact">write to Chuah</a>.</p>
     </div>
   </article>
@@ -47,11 +47,13 @@ title: Chuah Seong Rong, Software Engineer
   <h2 class="section__title">Work</h2>
   <div class="work">
     {% for j in site.data.jobs %}
+    {% if forloop.index == 3 %}<div class="work__rest">{% endif %}
     <article>
       <h3>{{ j.headline }}</h3>
       <p class="byline"><span>{{ j.role }}, {{ j.company }}</span><span>{{ j.place }}</span><span>{{ j.dates }}</span></p>
       {% for p in j.body %}<p>{{ p }}</p>{% endfor %}
     </article>
+    {% if forloop.last and forloop.index > 2 %}</div>{% endif %}
     {% endfor %}
   </div>
 </section>

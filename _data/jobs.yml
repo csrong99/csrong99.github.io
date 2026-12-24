@@ -1,13 +1,13 @@
 - company: Amaris Consulting
-  role: Consultant
+  role: Experienced Consultant
   place: Singapore
-  dates: August 2023 to present
+  dates: August 2023 to present; Consultant until October 2026
   headline: Ten engineers take on a coding agent, and features ship 70% faster
   body:
-    - Chuah led the “Pioneer” initiative, which brought GitHub Copilot Agent to a team of 10 engineers. Feature delivery sped up by 70% with test coverage at 90%.
+    - Chuah led the “Pioneer” initiative, which brought GitHub Copilot Agent to a team of 10 engineers. Feature delivery sped up by 70% with test coverage at 90%. Chuah also built the tooling behind it, with custom skills, multi-agent orchestration, MCP integrations and harness engineering.
     - The day job is distributed services for an insurance client, built with Java 8, 17 and 21, Spring Boot and Angular, and deployed on AWS through Docker, Terraform and Kubernetes. One service gained 60% in throughput from multithreading and the Producer/Consumer pattern.
-    - Chuah also designs cloud architectures and presents them to clients during scoping and discovery.
-- company: iFast Service Center
+    - With clients, Chuah turns client requirements into cloud architectures, presents them during scoping and discovery, and has managed an on-site deployment into a client’s live environment.
+- company: iFAST Capital
   role: IT Specialist
   place: Kuala Lumpur
   dates: November 2021 to August 2023
@@ -15,6 +15,13 @@
   body:
     - Chuah shipped monitoring for high-liquidity forex markets that handled 500 price updates a second in under 100 ms.
     - The wider work was trading platforms for clients in three countries, built with Java, Spring Boot, Angular, C# and the FIX Protocol, from requirements and test design through to production debugging. Critical production incidents were resolved in under three hours.
+- company: Tunku Abdul Rahman University College
+  role: Part-time Tutor
+  place: Kuala Lumpur
+  dates: January to June 2022
+  headline: Engineer takes a second desk, teaching Java
+  body:
+    - Alongside the iFAST job, Chuah taught Java, JavaServer Pages and web design in tutorials and practicals, and graded exams and coursework.
 - company: Nettium
   role: Software Engineer Intern
   place: Kuala Lumpur

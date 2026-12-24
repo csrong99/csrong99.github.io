@@ -22,7 +22,7 @@ Blog posts are Markdown files in a `_posts` folder. GitHub Pages runs Jekyll its
 A newspaper page is a grid with rules between the columns. CSS Grid gives you the columns but has no property for a line down the middle of a gap, so each column after the first draws its own:
 
 ```css
-.work article + article::before {
+.work > * + *::before {
   content: "";
   position: absolute;
   inset: 0 auto 0 calc(var(--gap) * -1);
@@ -32,7 +32,7 @@ A newspaper page is a grid with rules between the columns. CSS Grid gives you th
 
 The offset is half the gap, so the rule sits exactly between two stories. On a phone the columns stack and the same rule turns into a line above each story.
 
-The photographs are plain greyscale JPEGs. `mix-blend-mode: multiply` lets the salmon background show through their highlights, which is roughly what happens when black ink lands on coloured paper. The night edition switches the blending off, because multiplying onto a dark page would make the photos vanish.
+The photographs are plain greyscale JPEGs. `mix-blend-mode: multiply` lets the paper colour show through their highlights, which is roughly what happens when black ink lands on newsprint. The night edition switches the blending off, because multiplying onto a dark page would make the photos vanish.
 
 ## The crossword
 

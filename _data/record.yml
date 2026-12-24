@@ -5,6 +5,7 @@ certificates:
   - { what: "Certified Engineer in Computer Vision", where: "CertifAI, Skymind", when: "2021" }
   - { what: "CSX Cybersecurity Fundamentals", where: "ISACA", when: "2019" }
   - { what: "CCNA Routing and Switching", where: "Cisco", when: "2019" }
+  - { what: "Google IT Support", where: "Google" }
 leadership:
   - { what: "Lead, Google Developer Student Club", where: "Founded the TAR UC chapter, ran 6 events and taught 4 workshops", when: "2020–2021" }
   - { what: "Student Committee Chairperson, ICDXA2020", where: "Led a 50-person conference committee", when: "2019–2020" }
