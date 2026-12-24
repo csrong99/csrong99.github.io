@@ -1,6 +1,8 @@
 ---
 title: Why Siri knows when the bus is live, but not the train
 description: Singapore publishes live bus arrivals but no live train times. Filling the gap took a timetable, an index and a day that lasts longer than 24 hours.
+date: 2026-12-25
+published: false
 tags: [typescript, cloudflare workers, gtfs]
 ---
 

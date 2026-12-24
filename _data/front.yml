@@ -1,0 +1,23 @@
+location: Singapore
+motto: All the code that’s fit to ship
+lead:
+  headline: Engineer Modernises Legacy System, Cuts Incidents by 70%
+  standfirst: Chuah Seong Rong has spent five years building trading platforms and insurance systems in Java and Spring Boot.
+  photo: /assets/images/portrait.jpg
+  photo_alt: Chuah Seong Rong in a dark coat and round glasses, looking off to one side beside a stone wall
+  caption: Chuah Seong Rong, software engineer, Singapore.
+  text: |
+    As tech lead on a legacy modernisation project at Amaris Consulting, Chuah owned the refactoring roadmap and brought the incident rate down by 70%.
+
+    The work runs across the full stack, from JVM tuning and CI/CD pipelines to Angular frontends and Kubernetes deployments. It also runs outside the codebase: Chuah works directly with clients to turn business needs into cloud architecture.
+
+    Before insurance came trading. At iFast in Kuala Lumpur, Chuah built platforms used by clients in three countries.
+
+    [Read the work history](#work) or [write to Chuah](#contact).
+blog_intro: Notes on building software, with the parts that went wrong left in.
+contact_intro: Have a role, a project or a question? Write to Chuah here.
+links:
+- label: GitHub
+  url: https://github.com/csrong99
+- label: LinkedIn
+  url: https://www.linkedin.com/in/chuahseongrong/

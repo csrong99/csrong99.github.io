@@ -1,0 +1,211 @@
+# Editing forms for Pages CMS: https://pagescms.org/docs/configuration/
+media:
+  input: assets/images
+  output: /assets/images
+  categories: [image]
+  rename: safe
+  maxsize: 3MB
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, published]
+      primary: title
+      sort: [date, title]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Headline, type: string, required: true }
+      - { name: description, label: Summary, type: text, required: true, description: "One sentence. Shown under the headline, on the front page and in link previews." }
+      - { name: date, label: Date, type: date, required: true, description: "A post with a future date stays hidden until the site next rebuilds after that date." }
+      - { name: published, label: Published, type: boolean, default: false, description: "Off keeps the post off the website. It can still be read in the public GitHub repository." }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: body, label: Post, type: rich-text }
+
+  - name: front-page
+    label: Front page
+    type: group
+    items:
+      - name: front
+        label: Lead story and links
+        type: file
+        path: _data/front.yml
+        operations: false
+        fields:
+          - { name: location, label: Location, type: string }
+          - { name: motto, label: Motto, type: string }
+          - name: lead
+            label: Lead story
+            type: object
+            fields:
+              - { name: headline, label: Headline, type: string, required: true }
+              - { name: standfirst, label: Standfirst, type: text }
+              - { name: photo, label: Photo, type: image, description: "Shown in black and white." }
+              - { name: photo_alt, label: Photo description, type: string, description: "For people who cannot see the photo." }
+              - { name: caption, label: Caption, type: string }
+              - { name: text, label: Story, type: rich-text }
+          - { name: blog_intro, label: Blog page introduction, type: text }
+          - { name: contact_intro, label: Contact introduction, type: text, description: "Do not put a phone number or email address here. Readers use the form." }
+          - name: links
+            label: Footer links
+            type: object
+            list: { collapsible: { summary: "{label}" } }
+            fields:
+              - { name: label, label: Label, type: string, required: true }
+              - { name: url, label: Address, type: string, required: true }
+
+      - name: figures
+        label: Market report
+        type: file
+        path: _data/figures.yml
+        operations: false
+        fields:
+          - name: figures
+            label: Figures
+            type: object
+            list: { collapsible: { summary: "{name}" } }
+            fields:
+              - { name: name, label: Name, type: string, required: true }
+              - { name: value, label: Figure, type: string, required: true, description: "For example ▲ 70% or 500/s." }
+              - { name: note, label: Note, type: string }
+
+      - name: jobs
+        label: Work
+        type: file
+        path: _data/jobs.yml
+        operations: false
+        fields:
+          - name: jobs
+            label: Jobs
+            description: Newest first. The first job gets the largest headline.
+            type: object
+            list: { collapsible: { summary: "{company}: {role}" } }
+            fields:
+              - { name: company, label: Company, type: string, required: true }
+              - { name: role, label: Role, type: string, required: true }
+              - { name: place, label: Place, type: string }
+              - { name: dates, label: Dates, type: string }
+              - { name: headline, label: Headline, type: string, required: true }
+              - { name: body, label: Story, type: rich-text }
+
+      - name: projects
+        label: Projects
+        type: file
+        path: _data/projects.yml
+        operations: false
+        fields:
+          - name: projects
+            label: Projects
+            description: The first project is the lead.
+            type: object
+            list: { collapsible: { summary: "{title}" } }
+            fields:
+              - { name: title, label: Headline, type: string, required: true }
+              - { name: url, label: Link, type: string }
+              - { name: image, label: Picture, type: image }
+              - { name: alt, label: Picture description, type: string }
+              - { name: body, label: Story, type: rich-text }
+              - name: dialogue
+                label: Dialogue
+                description: Optional. Best used on the lead project only.
+                type: object
+                list: true
+                fields:
+                  - { name: who, label: Speaker, type: string }
+                  - { name: line, label: Line, type: text }
+
+      - name: skills
+        label: Skills
+        type: file
+        path: _data/skills.yml
+        operations: false
+        fields:
+          - name: groups
+            label: Groups
+            type: object
+            list: { collapsible: { summary: "{name}" } }
+            fields:
+              - { name: name, label: Group, type: string, required: true }
+              - name: skills
+                label: Skills
+                type: object
+                list: { collapsible: { summary: "{name}" } }
+                fields:
+                  - { name: name, label: Skill, type: string, required: true }
+                  - { name: versions, label: Versions, type: string }
+
+      - name: record
+        label: On the record
+        type: file
+        path: _data/record.yml
+        operations: false
+        fields:
+          - name: education
+            label: Education
+            type: object
+            list: { collapsible: { summary: "{what}, {when}" } }
+            fields:
+              - { name: what, label: Title, type: string, required: true }
+              - { name: where, label: Details, type: string }
+              - { name: when, label: Year, type: string }
+          - name: awards
+            label: Awards
+            type: object
+            list: { collapsible: { summary: "{what}, {when}" } }
+            fields:
+              - { name: what, label: Title, type: string, required: true }
+              - { name: where, label: Details, type: string }
+              - { name: when, label: Year, type: string }
+          - name: leadership
+            label: Leadership
+            type: object
+            list: { collapsible: { summary: "{what}, {when}" } }
+            fields:
+              - { name: what, label: Title, type: string, required: true }
+              - { name: where, label: Details, type: string }
+              - { name: when, label: Year, type: string }
+          - name: certificates
+            label: Certificates
+            type: object
+            list: { collapsible: { summary: "{what}, {when}" } }
+            fields:
+              - { name: what, label: Title, type: string, required: true }
+              - { name: where, label: Details, type: string }
+              - { name: when, label: Year, type: string }
+
+      - name: crossword
+        label: Crossword clues
+        type: file
+        path: _data/crossword.yml
+        operations: false
+        fields:
+          - { name: width, type: number, hidden: true }
+          - { name: height, type: number, hidden: true }
+          - name: entries
+            label: Clues
+            description: The answers and grid are fixed. Only the clues can be changed here.
+            type: object
+            list: { min: 10, max: 10, collapsible: { collapsed: true, summary: "{number} {direction}: {answer}" } }
+            fields:
+              - { name: number, label: Number, type: number, readonly: true }
+              - { name: direction, label: Direction, type: string, readonly: true }
+              - { name: x, type: number, hidden: true }
+              - { name: y, type: number, hidden: true }
+              - { name: answer, label: Answer, type: string, readonly: true }
+              - { name: clue, label: Clue, type: text, required: true }
+
+  - name: site
+    label: Site name
+    type: file
+    path: _config.yml
+    operations: false
+    fields:
+      - { name: title, label: Site name, type: string, required: true }
+      - { name: description, label: Description for search engines, type: text }
