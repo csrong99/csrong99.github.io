@@ -1,0 +1,26 @@
+title: The Seong Rong Times
+author:
+  name: Chuah Seong Rong
+description: >-
+  The portfolio and technical blog of Chuah Seong Rong, a software engineer in
+  Singapore who builds trading platforms and insurance systems in Java and Spring Boot.
+url: https://imseongrong.dev
+timezone: Asia/Singapore
+lang: en
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { image: /assets/images/share.png }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+# FormSubmit alias. It forwards to the private inbox without showing the address.
+contact_form: https://formsubmit.co/el/vixohe
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, node_modules]

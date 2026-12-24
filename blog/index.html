@@ -1,0 +1,16 @@
+---
+layout: default
+title: Blog
+description: Notes on software engineering by Chuah Seong Rong.
+---
+<div class="blog">
+  <h1>Blog</h1>
+  <p class="standfirst">Notes on building software, with the parts that went wrong left in.</p>
+  {% for post in site.posts %}
+  <article class="blog__item">
+    <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+    <p>{{ post.description }}</p>
+    {% include byline.html post=post %}
+  </article>
+  {% endfor %}
+</div>

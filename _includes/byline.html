@@ -1,0 +1,2 @@
+{% assign words = include.post.content | strip_html | number_of_words %}{% assign mins = words | divided_by: 220 | plus: 1 -%}
+<p class="byline"><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %B %Y" }}</time><span>{{ mins }} min read</span>{% if include.post.tags.size > 0 %}<span>{{ include.post.tags | join: ", " }}</span>{% endif %}</p>

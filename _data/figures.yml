@@ -1,0 +1,5 @@
+- { name: Incident rate, move: "▼ 70%", note: "Legacy modernisation, as tech lead, Amaris" }
+- { name: Feature delivery, move: "▲ 70%", note: "Copilot Agent across 10 engineers, Amaris" }
+- { name: Service throughput, move: "▲ 60%", note: "Multithreading and Producer/Consumer, Amaris" }
+- { name: Forex prices, move: "500/s", note: "Processed in under 100 ms, iFAST" }
+- { name: Test coverage, move: "90%", note: "During the Copilot Agent rollout, Amaris" }
