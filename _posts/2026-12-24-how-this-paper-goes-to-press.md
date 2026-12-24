@@ -1,11 +1,15 @@
 ---
 title: How this paper goes to press
-description: This site is a newspaper made of Markdown, a few YAML files and no build pipeline of its own.
+description: >-
+  This site is a newspaper made of Markdown, a few YAML files and no build
+  pipeline of its own.
 date: 2026-12-24
-published: true
-tags: [jekyll, css, github pages]
+published: false
+tags:
+  - jekyll
+  - css
+  - github pages
 ---
-
 The site you are reading replaces a single 1,200-line HTML page. Every change to that page, even a new job title, meant finding the right `div` in the right nest of `div`s. This version keeps the words in one place and the layout in another.
 
 ## Words in data, layout in templates
