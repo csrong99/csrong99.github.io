@@ -8,14 +8,15 @@
   </script>
   <link rel="icon" href="/assets/icon/c.ico">
   <link rel="preload" href="/assets/fonts/libre-caslon-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/paper.css">
+  <link rel="stylesheet" href="/assets/css/paper.css?v={{ site.time | date: '%s' }}">
   {% seo %}
   {% feed_meta %}
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/flip.js?v={{ site.time | date: '%s' }}"></script>
+  <script src="/assets/js/main.js?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead{% unless page.front %} masthead--small{% endunless %}">
+  <header class="masthead{% unless page.front %} masthead--small{% endunless %}" data-page="front">
     <div class="masthead__strip">
       <span>{{ site.data.front.location }}</span>
       <time id="today" datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: "%A, %-d %B %Y" }}</time>
@@ -36,12 +37,27 @@
   <main id="main">
     {{ content }}
   </main>
-  <footer class="footer">
+  <footer class="footer" data-page="contact">
     <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
     <ul>
       {% for l in site.data.front.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
       <li><a href="/feed.xml">RSS</a></li>
     </ul>
   </footer>
+  {% if page.front %}
+  <nav class="folio" id="folio" aria-label="Pages">
+    <button type="button" aria-label="Previous page">←</button>
+    <select aria-label="Go to page">
+      <option value="front">1. Front page</option>
+      <option value="work">2. Work</option>
+      <option value="projects">3. Projects</option>
+      <option value="skills">4. Skills</option>
+      <option value="record">5. On the record</option>
+      <option value="crossword">6. Crossword</option>
+      <option value="contact">7. Letters</option>
+    </select>
+    <button type="button" aria-label="Next page">→</button>
+  </nav>
+  {% endif %}
 </body>
 </html>
