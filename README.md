@@ -19,7 +19,8 @@ Sign in to [Pages CMS](https://app.pagescms.org) with GitHub and open this repos
 A post shows on the site only when **Published** is on and its date is not in the future.
 
 This repository is public, so unpublished posts can still be read here. Do not put a phone number, an email address
-or a private photo in any field. The contact form posts to the FormSubmit alias in `_config.yml`, which keeps the
+or a private photo in any field. The one exception, chosen by the owner, is the resume in `assets/doc`, which is published
+exactly as supplied. The contact form posts to the FormSubmit alias in `_config.yml`, which keeps the
 inbox address private.
 
 Colours and type are in `assets/css/paper.css`. Page order is in `index.html`.

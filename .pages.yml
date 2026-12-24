@@ -1,10 +1,19 @@
 # Editing forms for Pages CMS: https://pagescms.org/docs/configuration/
 media:
-  input: assets/images
-  output: /assets/images
-  categories: [image]
-  rename: safe
-  maxsize: 3MB
+  - name: images
+    label: Images
+    input: assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+    maxsize: 3MB
+  - name: documents
+    label: Documents
+    input: assets/doc
+    output: /assets/doc
+    extensions: [pdf]
+    rename: safe
+    maxsize: 5MB
 
 settings:
   content:
@@ -51,6 +60,7 @@ content:
               - { name: photo_alt, label: Photo description, type: string, description: "For people who cannot see the photo." }
               - { name: caption, label: Caption, type: string }
               - { name: text, label: Story, type: rich-text }
+          - { name: resume, label: Resume (PDF), type: file, options: { media: documents, extensions: [pdf] }, description: "Readers download this file exactly as uploaded, including any contact details in it." }
           - { name: blog_intro, label: Blog page introduction, type: text }
           - { name: contact_intro, label: Contact introduction, type: text, description: "Do not put a phone number or email address here. Readers use the form." }
           - name: links
